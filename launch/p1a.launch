@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen"/>
+    
+    <node pkg="p1_dthirukondac" type="script/initials_node.py" name="draw_initials" output="screen"/>
+</launch>

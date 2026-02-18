@@ -1,0 +1,6 @@
+
+<launch>
+  <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen"/>
+  <node pkg="p1_dthirukondac" type="hunter_runner_node.py" name="hunter_runner"
+        output="screen" launch-prefix="bash -c 'sleep 2; $0 $@'"/>
+</launch>
